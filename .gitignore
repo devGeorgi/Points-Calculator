@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+output/
+competitions/*/clubelo_ratings_cache.json
+competitions/*/clubelo_ratings_cache.json.tmp

@@ -1,0 +1,37 @@
+matchday,home_team,away_team
+7,Besiktas,Union Saint-Gilloise
+7,Ararat-Armenia,NK Celje
+7,Ferencvaros,Juventus
+7,Jagiellonia Bialystok,Lyon
+7,Lillestrom,Bournemouth
+7,NEC Nijmegen,Benfica
+7,Olympiakos FC,TSG Hoffenheim
+7,Real Sociedad,FC Viktoria Plzen
+7,Sturm Graz,OFI
+7,AZ Alkmaar,Dinamo Zagreb
+7,Bayer Leverkusen,Red Bull Salzburg
+7,Celtic,Marseille
+7,Crystal Palace,Sparta Prague
+7,Hapoel Beer-Sheva,Celta Vigo
+7,Lech Poznan,Torreense
+7,Levski Sofia,AC Milan
+7,Anderlecht,Sunderland
+7,Rennes,Omonia Nicosia
+8,AC Milan,Ararat-Armenia
+8,Sparta Prague,Rennes
+8,Bournemouth,Hapoel Beer-Sheva
+8,Red Bull Salzburg,Crystal Palace
+8,FC Viktoria Plzen,Jagiellonia Bialystok
+8,Dinamo Zagreb,Sturm Graz
+8,Juventus,Real Sociedad
+8,NK Celje,NEC Nijmegen
+8,OFI,Lech Poznan
+8,Marseille,Anderlecht
+8,Lyon,Bayer Leverkusen
+8,Omonia Nicosia,Besiktas
+8,Union Saint-Gilloise,Celtic
+8,Celta Vigo,Lillestrom
+8,Torreense,Olympiakos FC
+8,Benfica,AZ Alkmaar
+8,Sunderland,Levski Sofia
+8,TSG Hoffenheim,Ferencvaros

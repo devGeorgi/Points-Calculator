@@ -1,0 +1,38 @@
+{
+  "phases": [
+    {
+      "name": "Direct qualification to round of 16",
+      "start": 1,
+      "end": 8,
+      "qualifies": true
+    },
+    {
+      "name": "Knockout phase play-offs",
+      "start": 9,
+      "end": 24,
+      "qualifies": true
+    },
+    {
+      "name": "Eliminated",
+      "start": 25,
+      "end": null,
+      "qualifies": false
+    }
+  ],
+  "tiebreakers": ["goal_difference", "goals_for"],
+  "simulation": {
+    "max_goals_per_team": 8,
+    "monte_carlo_samples": 10000,
+    "random_seed": 42,
+    "home_advantage_elo": 65,
+    "default_goals_per_team": 1.35
+  },
+  "elo": {
+    "ranking_url": "https://clubelo.com/Ranking",
+    "cache_file": "clubelo_ratings_cache.json",
+    "local_file": "elo_ratings.csv",
+    "aliases_file": "elo_aliases.json",
+    "refresh_days": 7,
+    "fallback_rating": 1500
+  }
+}

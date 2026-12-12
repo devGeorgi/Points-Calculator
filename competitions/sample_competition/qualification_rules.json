@@ -1,0 +1,47 @@
+{
+  "phases": [
+    {
+      "name": "Direct qualification",
+      "start": 1,
+      "end": 2,
+      "qualifies": true,
+      "top_utility": 1.0,
+      "bottom_utility": 0.75
+    },
+    {
+      "name": "Playoff qualification",
+      "start": 3,
+      "end": 4,
+      "qualifies": true,
+      "top_utility": 0.5,
+      "bottom_utility": 0.25
+    },
+    {
+      "name": "Eliminated",
+      "start": 5,
+      "end": null,
+      "qualifies": false,
+      "top_utility": -0.25,
+      "bottom_utility": -1.0
+    }
+  ],
+  "tiebreakers": [
+    "goal_difference",
+    "goals_for"
+  ],
+  "simulation": {
+    "max_goals_per_team": 8,
+    "monte_carlo_samples": 10000,
+    "random_seed": 42,
+    "home_advantage_elo": 65,
+    "default_goals_per_team": 1.35
+  },
+  "elo": {
+    "ranking_url": "https://clubelo.com/Ranking",
+    "cache_file": "clubelo_ratings_cache.json",
+    "local_file": "elo_ratings.csv",
+    "aliases_file": "elo_aliases.json",
+    "refresh_days": 7,
+    "fallback_rating": null
+  }
+}

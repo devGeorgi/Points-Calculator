@@ -1,0 +1,7 @@
+team,matches_played,wins,draws,losses,goals_for,goals_against,goal_difference,points
+Blue United,6,2,2,2,8,8,0,8
+Red Athletic,6,4,1,1,12,6,6,13
+Gold Town,6,3,2,1,9,5,4,11
+Green Rovers,6,2,3,1,7,5,2,9
+Silver FC,6,2,1,3,7,10,-3,7
+Amber City,6,1,1,4,5,14,-9,4

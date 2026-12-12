@@ -1,0 +1,7 @@
+matchday,home_team,away_team
+7,Blue United,Red Athletic
+7,Gold Town,Green Rovers
+7,Silver FC,Amber City
+8,Gold Town,Blue United
+8,Red Athletic,Silver FC
+8,Green Rovers,Amber City

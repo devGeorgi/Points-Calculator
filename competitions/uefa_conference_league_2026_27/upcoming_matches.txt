@@ -1,0 +1,19 @@
+matchday,home_team,away_team
+6,Ajax,Getafe
+6,Atalanta,Mjallby
+6,Borac Banja Luka,Riga
+6,Braga,Egnatia
+6,Crvena Zvezda,Trabzonspor
+6,CSKA Sofia,Thun
+6,Gent,Brann
+6,Inter Escaldes,Aarhus
+6,Jablonec,Iberia Tbilisi
+6,Kauno Zalgiris,Freiburg
+6,Lugano,Sint-Truidense
+6,Midtjylland,Hajduk Split
+6,Monaco,Lincoln Red Imps
+6,Nordsjaelland,KuPS Kuopio
+6,Pafos,Hearts
+6,Panathinaikos,Brighton
+6,Twente,Kairat Almaty
+6,Universitatea Craiova,Copenhagen

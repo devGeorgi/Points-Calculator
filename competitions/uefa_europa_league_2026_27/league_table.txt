@@ -1,0 +1,37 @@
+team,matches_played,wins,draws,losses,goals_for,goals_against,goal_difference,points
+Juventus,6,5,1,0,20,6,14,16
+Bayer Leverkusen,6,5,0,1,14,1,13,15
+Benfica,6,5,0,1,19,8,11,15
+Bournemouth,6,5,0,1,15,6,9,15
+Ferencvaros,6,4,1,1,12,5,7,13
+NEC Nijmegen,6,4,1,1,14,12,2,13
+Union Saint-Gilloise,6,3,3,0,14,6,8,12
+AZ Alkmaar,6,4,0,2,12,6,6,12
+Olympiakos FC,6,3,2,1,7,6,1,11
+TSG Hoffenheim,6,3,1,2,13,8,5,10
+Besiktas,6,3,1,2,13,13,0,10
+Red Bull Salzburg,6,3,1,2,6,8,-2,10
+Crystal Palace,6,2,3,1,13,9,4,9
+AC Milan,6,3,0,3,11,9,2,9
+Anderlecht,6,3,0,3,10,8,2,9
+FC Viktoria Plzen,6,3,0,3,10,9,1,9
+Rennes,6,2,3,1,7,7,0,9
+Lyon,6,2,3,1,8,9,-1,9
+Celtic,6,3,0,3,11,14,-3,9
+Real Sociedad,6,2,2,2,13,8,5,8
+Levski Sofia,6,2,2,2,7,7,0,8
+Sunderland,6,2,2,2,5,8,-3,8
+Dinamo Zagreb,6,2,1,3,6,8,-2,7
+Marseille,6,2,1,3,4,7,-3,7
+Torreense,6,2,0,4,10,14,-4,6
+NK Celje,6,1,3,2,6,10,-4,6
+Omonia Nicosia,6,2,0,4,9,14,-5,6
+OFI,6,2,0,4,7,13,-6,6
+Jagiellonia Bialystok,6,1,2,3,7,10,-3,5
+Lech Poznan,6,1,2,3,6,15,-9,5
+Sparta Prague,6,1,1,4,8,11,-3,4
+Celta Vigo,6,1,1,4,6,9,-3,4
+Sturm Graz,6,1,1,4,4,10,-6,4
+Lillestrom,6,0,3,3,5,13,-8,3
+Hapoel Beer-Sheva,6,0,1,5,3,15,-12,1
+Ararat-Armenia,6,0,0,6,6,19,-13,0
